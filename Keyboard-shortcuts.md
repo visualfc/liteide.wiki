@@ -3,7 +3,7 @@ LiteIDE keyboard shortcuts
 <table> <tbody>
 
     <tr> 
-        <th colspan="2">Standard Shortcuts</th> 
+        <th colspan="2">Standard</th> 
     </tr>
     <tr> <td>New</td> <td>Ctrl+N</td> </tr> 
     <tr> <td>Open</td> <td>Ctrl+O</td> </tr>
@@ -11,7 +11,7 @@ LiteIDE keyboard shortcuts
     <tr> <td>Close</td> <td>Ctrl+W</td> </tr>
 
     <tr> 
-        <th colspan="2">Editor Shortcuts</th> 
+        <th colspan="2">Editor</th> 
     </tr>
     <tr> <td>Cut</td> <td>Ctrl+X</td> </tr>
     <tr> <td>Copy</td> <td>Ctrl+C</td> </tr>
@@ -26,7 +26,7 @@ LiteIDE keyboard shortcuts
     <tr> <td>Go to Next Block</td> <td>Ctrl+]</td> </tr>
 
     <tr> 
-        <th colspan="2">Find Shortcuts</th>
+        <th colspan="2">Find</th>
     </tr>
     <tr> <td>Find</td> <td>Ctrl+F</td> </tr>
     <tr> <td>Find Next</td> <td>F3</td> </tr>
@@ -35,7 +35,7 @@ LiteIDE keyboard shortcuts
     <tr> <td>Find in File</td> <td>Ctrl+Shift+F</td> </tr>
 
     <tr>
-        <th colspan="2">Build Project Shortcuts</th>
+        <th colspan="2">Build Project</th>
     </tr>
     <tr> <td>Build</td> <td>Ctrl+B,F7</td> </tr>
     <tr> <td>Install</td> <td>Ctrl+F8</td> </tr>
@@ -45,13 +45,13 @@ LiteIDE keyboard shortcuts
     <tr> <td>Run in Term</td> <td>Ctrl+Shift+F5</td> </tr>
 
     <tr>
-        <th colspan="2">Build File Shortcuts</th>
+        <th colspan="2">Build file</th>
     </tr>
     <tr> <td>FileBuild</td> <td>F6</td> </tr>
     <tr> <td>FileRun</td> <td>Alt+F6</td> </tr>
 
     <tr>
-        <th colspan="2">Build File's Project Shortcuts</th>
+        <th colspan="2">Build file's project</th>
     </tr>
     <tr> <td>Build</td> <td>Alt+F7</td> </tr>
     <tr> <td>Install</td> <td>Alt+F8</td> </tr>
@@ -60,7 +60,7 @@ LiteIDE keyboard shortcuts
     <tr> <td>Run in Term</td> <td>Alt+Shift+F5</td> </tr>
 
     <tr>
-        <th colspan="2">Debug Shortcuts</th>
+        <th colspan="2">Debug</th>
     </tr>
     <tr> <td>Debug</td> <td>F5</td> </tr>
     <tr> <td>Continue</td> <td>F5</td> </tr>
