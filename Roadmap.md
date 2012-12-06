@@ -15,3 +15,6 @@ LiteIDE Roadmap
 * New semantic analysis
 * Expression information realtime tooltip
 * Jump to declaration to fast
+
+### Documents
+* Change all document to markdown
