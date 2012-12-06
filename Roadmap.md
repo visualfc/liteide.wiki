@@ -6,8 +6,8 @@ LiteIDE Roadmap
 * <strike>c++ fronted</strike>
 * go frontend
 
-### Go syntax parser
-* New semantic analysis
-
 ### Editor
 * Markdown support
+
+### Go syntax parser
+* New semantic analysis
