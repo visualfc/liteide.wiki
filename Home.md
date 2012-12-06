@@ -8,4 +8,7 @@ This is the main wiki for [LiteIDE](http://github.com/visualfc/liteide/). Please
 ## Customizing LiteIDE
 * [[FAQ]]
 
+## Roadmap
+* [[Roadmap]]
+
 [[Changelog]]
