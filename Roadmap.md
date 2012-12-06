@@ -8,5 +8,5 @@ LiteIDE Roadmap
 * <strike>c++ fronted</strike>
 * go frontend
 
-### goapi
+### Go syntax parser
 * New semantic analysis
