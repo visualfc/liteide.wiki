@@ -12,6 +12,6 @@ LiteIDE Roadmap
 ### Go syntax parser
 * <strike>Expression information view</strike>
 * <strike>Jump to declaration</strike>
-* Expression information realtime tooltip
 * New semantic analysis
+* Expression information realtime tooltip
 * Jump to declaration to fast
