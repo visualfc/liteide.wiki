@@ -8,10 +8,10 @@ LiteIDE Roadmap
 ### Editor
 * Markdown support
 * Source code lint
-* <strike>Expression information view</strike>
-* Expression information realtime tooltip
-* <strike>Jump to declaration</strike>
-* Jump to declaration to fast
 
 ### Go syntax parser
+* <strike>Expression information view</strike>
+* <strike>Jump to declaration</strike>
+* Expression information realtime tooltip
 * New semantic analysis
+* Jump to declaration to fast
