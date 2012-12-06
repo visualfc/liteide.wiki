@@ -8,6 +8,7 @@ LiteIDE Roadmap
 
 ### Editor
 * Markdown support
+* Source code lint
 
 ### Go syntax parser
 * New semantic analysis
