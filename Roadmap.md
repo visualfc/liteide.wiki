@@ -8,6 +8,8 @@ LiteIDE Roadmap
 ### Editor
 * Markdown support
 * Source code lint
+* <strike>Expression information view</strike>
+* Expression information for mouse tooltip
 
 ### Go syntax parser
 * New semantic analysis
