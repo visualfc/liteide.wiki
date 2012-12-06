@@ -11,4 +11,6 @@ This is the main wiki for [LiteIDE](http://github.com/visualfc/liteide/). Please
 ## Roadmap
 * [[Roadmap]]
 
+***
+
 [[Changelog]]
