@@ -1,181 +1,136 @@
-LiteIDE FAQ
+<!-- FAQ -->
 
-## LiteEnv Plugin
+# LiteIDE FAQ
 
+## Environment
 LiteIDE environment setup plugin
 
 ### Select Environment
-
 Select current use environment, default system
 
-*   Windows - win64 or win32
-*   Linux - linux64 or linux32
-*   MacOSX - darwin64 or darwin32
+* Windows - system win64 win32
+* Linux - system linux64 linux32
+* MacOSX - system darwin64 darwin32
 
-Configure Environment
+### Configure Environment
+Options -> LiteEnv, double clicked *.env file to editor.
 
-1.  Menu: View -> Options -> LiteEnv or Welcome: Options -> LiteEnv
-2.  Double-click .env file to edit
+Example `win32.env`
 
-Example win32.env
-```
-#win32 environment
+	#win32 environment
+	
+	GOROOT=c:\go
+	GOARCH=386
+	GOOS=windows
+	
+	PATH=%GOROOT%\bin;%PATH%
+	
+	LITEIDE_GDB=gdb
+	LITEIDE_MAKE=mingw32-make
+	LITEIDE_TERM=%COMSPEC%
+	LITEIDE_TERMARGS=
+	LITEIDE_EXEC=%COMSPEC%
+	LITEIDE_EXECOPT=/C
 
-GOROOT=c:\go
-GOARCH=386
-GOOS=windows
 
-PATH=%GOROOT%\bin;%PATH%
+Example `linux32.env`
+	#linux32 environment
+	
+	GOROOT=$HOME/go
+	GOARCH=386
+	GOOS=linux
+	
+	PATH=$GOROOT/bin:$PATH
+	
+	LITEIDE_GDB=gdb
+	LITEIDE_MAKE=make
+	LITEIDE_TERM=/usr/bin/gnome-terminal
+	LITEIDE_TERMARGS=
+	LITEIDE_EXEC=/usr/bin/xterm
+	LITEIDE_EXECOPT=-e
 
-LITEIDE_GDB=gdb
-LITEIDE_MAKE=mingw32-make
-LITEIDE_TERM=%COMSPEC%
-LITEIDE_TERMARGS=
-LITEIDE_EXEC=%COMSPEC%
-LITEIDE_EXECOPT=/C
-```
-
-Example linux64.env
-```
-#linux64 environment
-
-GOROOT=$HOME/go
-GOARCH=amd64
-GOOS=linux
-
-PATH=$GOROOT/bin:$PATH
-
-LITEIDE_GDB=gdb
-LITEIDE_MAKE=make
-LITEIDE_TERM=/usr/bin/gnome-terminal
-LITEIDE_TERMARGS=
-LITEIDE_EXEC=/usr/bin/xterm
-LITEIDE_EXECOPT=-e
-```
-
-## LiteBuild Plugin
-
+## Build System
 LiteIDE build system, build project or file, if file belong a project
 
 ### Configure Build
+Options -> LiteBuild, double clicked *.xml file to editor.
 
-1.  Menu: View -> Options -> LiteBuild or Welcome: Options -> LiteBuild
-2.  Double-click .xml file to edit
+Example gosrc.xml
 
-example gosrc.xml
-```xml
-<mime-info>
-    <mime-type type="text/x-gosrc" id="gosrc" work="$(EDITOR_DIR)" ver="1">
-        <config id="Go" name="GO" value="$(GOROOT)/bin/go"/>
-        <config id="GoExec" name="GOEXEC" value="$(LITEAPPDIR)/goexec"/>
-        <config id="ErrRegex" name="ERRREGEX" value="([\w\d_\/\.]+):(\d+):"/>
-        <custom id="TargetArgs" name="TARGETARGS" value=""/>
-        <custom id="BuildArgs" name="BUILDARGS" value=""/>
-        <custom id="InstallArgs" name="INSTALLARGS" value=""/>
-        <action id="Build" img="blue/build.png" key="Ctrl+B;F7" cmd="$(GO)" args="build $(BUILDARGS)" save="all" output="true" codec="" regex="$(ERRREGEX)"/>
-        <action id="Install" menu="Build" img="blue/install.png" key="Ctrl+F8" cmd="$(GO)" args="install $(INSTALLARGS)" save="all" output="true"/>
-        <action id="Clean" menu="Build" img="blue/clean.png" cmd="$(GO)" args="clean" save="all" output="true"/>
-        <action id="CleanAll" menu="Build" img="blue/cleanall.png" cmd="$(GO)" args="clean -i" save="all" output="true"/>
-        <action id="BuildAndRun" img="blue/buildrun.png" key="Ctrl+R;Ctrl+F7" task="Build;Run"/>
-        <action id="Run" menu="BuildAndRun" img="blue/run.png" key="Ctrl+F5" cmd="$(EDITOR_DIRNAME_GO)" args="$(TARGETARGS)" output="true" codec="utf-8" readline="true"/>
-        <action id="RunTerm" menu="BuildAndRun" img="blue/runterm.png" key="Ctrl+Shift+F5" cmd="$(LITEIDE_EXEC)" args="$(LITEIDE_EXECOPT) $(GOEXEC) $(EDITOR_DIRNAME_GO) $(TARGETARGS)" output="false" readline="true"/>
-        <action id="FileRun" menu="BuildAndRun" img="gray/filerun.png" key="Alt+F6" cmd="$(GO)" args="run $(EDITOR_NAME)" save="editor" output="true" codec="utf-8" readline="true"/>
-        <action id="Test" img="blue/test.png" key="Ctrl+T" cmd="$(GO)" args="test" save="all" output="true" codec="utf-8"/>
-        <action id="Get" menu="Test" img="blue/get.png" cmd="$(GO)" args="get -v ." save="all" output="true" codec="utf-8"/>
-        <action id="Fmt" menu="Test" img="blue/fmt.png" cmd="$(GO)" args="fmt" save="all" output="true" regex="$(ERRREGEX)"/>
-        <action id="Vet" menu="Test" img="blue/vet.png" cmd="$(GO)" args="vet" save="all" output="true" regex="$(ERRREGEX)"/>
-        <debug id="Debug" cmd="$(EDITOR_DIRNAME_GO)" args="$(TARGETARGS)" work="$(EDITOR_DIR)"/>
-    </mime-type>
-</mime-info>
-```
+	<?xml version="1.0" encoding="UTF-8"?>
+	<mime-info xmlns='http://www.freedesktop.org/standards/shared-mime-info'>
+		<mime-type type="text/x-gosrc" id="gosrc" work="$(EDITOR_DIR)" ver="1">
+			<config id="Go" name="GO" value="$(GOROOT)/bin/go"/>
+			<config id="GoExec" name="GOEXEC" value="$(LITEAPPDIR)/goexec"/>
+			<config id="ErrRegex" name="ERRREGEX" value="([\w\d_\\/\.]+):(\d+):"/>
+			<custom id="TargetArgs" name="TARGETARGS" value=""/>
+			<custom id="BuildArgs" name="BUILDARGS" value=""/>
+			<custom id="InstallArgs" name="INSTALLARGS" value=""/>
+			<action id="Build" img="blue/build.png" key="Ctrl+B;F7" cmd="$(GO)" args="build $(BUILDARGS)" save="all" output="true" codec="" regex="$(ERRREGEX)" />
+			<action id="Install" menu="Build" img="blue/install.png" key="Ctrl+F8" cmd="$(GO)" args="install $(INSTALLARGS)" save="all" output="true"/>
+			<action id="Clean" menu="Build" img="blue/clean.png" cmd="$(GO)" args="clean" save="all" output="true"/>
+			<action id="CleanAll" menu="Build" img="blue/cleanall.png" cmd="$(GO)" args="clean -i" save="all" output="true"/>
+			<action id="BuildAndRun" img="blue/buildrun.png" key="Ctrl+R;Ctrl+F7" task="Build;Run"/>
+			<action id="Run" menu="BuildAndRun" img="blue/run.png" key="Ctrl+F5" cmd="$(EDITOR_DIRNAME_GO)" args="$(TARGETARGS)" output="true" codec="utf-8" readline="true"/>
+			<action id="RunTerm" menu="BuildAndRun" img="blue/runterm.png" key="Ctrl+Shift+F5" cmd="$(LITEIDE_EXEC)" args="$(LITEIDE_EXECOPT) $(GOEXEC) $(EDITOR_DIRNAME_GO) $(TARGETARGS)" output="false" readline="true"/>
+			<action id="FileRun" menu="BuildAndRun" img="gray/filerun.png" key="Alt+F6" cmd="$(GO)" args="run $(EDITOR_NAME)" save="editor" output="true" codec="utf-8" readline="true"/>
+			<action id="Test" img="blue/test.png" key = "Ctrl+T" cmd="$(GO)" args="test" save="all" output="true" codec="utf-8"/>
+			<action id="Get" menu="Test" img="blue/get.png" cmd="$(GO)" args="get -v ." save="all" output="true" codec="utf-8"/>
+			<action id="Fmt" menu="Test" img="blue/fmt.png" cmd="$(GO)" args="fmt" save="all" output="true" regex="$(ERRREGEX)"/>
+			<action id="Vet" menu="Test" img="blue/vet.png" cmd="$(GO)" args="vet" save="all" output="true" regex="$(ERRREGEX)"/>
+			<debug id="Debug" cmd="$(EDITOR_DIRNAME_GO)" args="$(TARGETARGS)" work="$(EDITOR_DIR)"/>
+		</mime-type>	
+	</mime-info>
 
-## How to use GOBIN
+## Gocode
+Use gocode word complete, example input `fmt.`
 
-1.  Edit current env, example linux64.env
-```
-GOBIN=$HOME/bin
-PATH=$GOBIN:$PATH
-```
-
-2.  LiteIDE -> Option -> LiteBuild -> Edit gosrc.xml 
-```xml
-<config id="Go" name="GO" value="$(GOROOT)/bin/go"/>
-
-<config id="Go" name="GO" value="$(GOBIN)/go"/>
-```
-
-3.  Restart LiteIDE
-
-## GolangCode Plugin
-
-Use gocode word complete, example fmt.
+GitHub:	<https://github.com/nsf/gocode>
 
 ### Install gocode
-```
-$ export GOROOT=$HOME/go
-$ export PATH=$HOME/go/bin:$PATH
-$ go get -u github.com/nsf/gocode 
-```
+	$ export GOROOT=$HOME/go
+	$ export PATH=$HOME/go/bin:$PATH
+	$ go get -u github.com/nsf/gocode
 
-### Load gocode incorrect
+## Golang document
+Golang doc browser and api search.
 
-Test gocode status (my = my computer name)
-```
-$ gocode status
-```
-dial unix /tmp/acrserver.my: dial unix /tmp/acrserver.my: connection refused
-```
-$ rm /tmp/acrserver.my
-```
+### Find golang api
+example input `zip` or `fmt.P`
 
-Reload LiteIDE
-
-## GolangDoc Plugin
-
-Golang doc browser and search
-
-### Find package
-
-example input "zip"
-```
-archive/zip
-compress/bzip2
-compress/gzip
-```
-The result best match is archive/zip, auto open zip package document.
-
-## CodeSearch Plugin
-
+## Search and replace
 Editor code search and replace
 
 ### Regex
 
-(Colo)(u)(r) -> \1\3
+Replace regex:
+`(Colo)(u)(r)` -> `\1\3`
 
-## LiteDebug Plugin
-
+## Golang Debug
 LiteIDE debug plugin
 
 ### Gdb version >= 7.1
-
 Golang debug request gdb version 7.1 or high
 
 ### Source path
-
 The file or project source path cannot include outsite space or latin1 char
 
 ### Environment LITEIDE_GDB
-
 example LiteEnv -> win64.env
-```
-PATH=c:/go-w64/bin;%PATH%
-GOROOT=c:/go-w64
-GOBIN=c:/go-w64/bin
-GOARCH=amd64
-GOOS=windows
-LITEIDE_GDB=gdb64
-```
-
+	#win64 environment
+	
+	GOROOT=c:\go-w64
+	GOARCH=amd64
+	GOOS=windows
+	
+	PATH=%GOROOT%\bin;%PATH%
+	
+	LITEIDE_GDB=gdb64
+	LITEIDE_MAKE=mingw32-make
+	LITEIDE_TERM=%COMSPEC%
+	LITEIDE_TERMARGS=
+	LITEIDE_EXEC=%COMSPEC%
+	LITEIDE_EXECOPT=/C
+	
 ### WIN32 and WIN64
-
-WIN32 request gdb.exe, WIN64 request gdb64.exe.
+WIN32 request gdb.exe,WIN64 request gdb64.exe.
