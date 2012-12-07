@@ -10,6 +10,9 @@ LiteIDE Roadmap
 * Source code lint
 * Mark all occurrences
 
+### Code completer helper
+* Show function arguments
+
 ### Go syntax parser
 * <strike>Expression information view</strike>
 * <strike>Jump to declaration</strike>
