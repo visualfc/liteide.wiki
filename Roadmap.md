@@ -8,6 +8,7 @@ LiteIDE Roadmap
 ### Editor
 * Markdown support
 * Source code lint
+* Mark all occurrences
 
 ### Go syntax parser
 * <strike>Expression information view</strike>
