@@ -24,6 +24,7 @@ LiteIDE keyboard shortcuts
     <tr> <td>Go to Match Brace</td> <td>Ctrl+E</td> </tr>
     <tr> <td>Go to Previous Block</td> <td>Ctrl+[</td> </tr>
     <tr> <td>Go to Next Block</td> <td>Ctrl+]</td> </tr>
+    <tr> <td>Comment/Uncomment line or selected text</td> <td>Ctrl+/</td> </tr>
 
     <tr> 
         <th colspan="2">Find</th>
