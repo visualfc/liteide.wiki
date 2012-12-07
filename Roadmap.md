@@ -7,11 +7,11 @@ LiteIDE Roadmap
 
 ### Editor
 * Markdown support
-* Source code lint
-* Mark all occurrences
+* Source code lint ([google code issue #75](http://code.google.com/p/golangide/issues/detail?id=75))
+* Mark all occurrences ([issue #7](https://github.com/visualfc/liteide/issues/7))
 
 ### Code completer helper
-* Show function arguments
+* Show function arguments ([issue #6](https://github.com/visualfc/liteide/issues/6))
 
 ### Go syntax parser
 * <strike>Expression information view</strike>
