@@ -25,6 +25,8 @@ LiteIDE keyboard shortcuts
     <tr> <td>Go to Previous Block</td> <td>Ctrl+[</td> </tr>
     <tr> <td>Go to Next Block</td> <td>Ctrl+]</td> </tr>
     <tr> <td>Comment/Uncomment line or selected text</td> <td>Ctrl+/</td> </tr>
+    <tr> <td>View Cursor Information</td> <td>F1</td> </tr>
+    <tr> <td>Jump to Declaration</td> <td>F2</td> </tr>
 
     <tr> 
         <th colspan="2">Find</th>
@@ -36,9 +38,9 @@ LiteIDE keyboard shortcuts
     <tr> <td>Find in File</td> <td>Ctrl+Shift+F</td> </tr>
 
     <tr>
-        <th colspan="2">Build Project</th>
+        <th colspan="2">Build project</th>
     </tr>
-    <tr> <td>Build</td> <td>Ctrl+B,F7</td> </tr>
+    <tr> <td>Build</td> <td>Ctrl+B, F7</td> </tr>
     <tr> <td>Install</td> <td>Ctrl+F8</td> </tr>
     <tr> <td>Test</td>  <td>Ctrl+T</td> </tr>
     <tr> <td>Run</td> <td>Ctrl+F5</td> </tr>
