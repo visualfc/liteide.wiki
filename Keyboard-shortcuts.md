@@ -25,7 +25,7 @@ LiteIDE keyboard shortcuts
     <tr> <td>Go to Previous Block</td> <td>Ctrl+[</td> </tr>
     <tr> <td>Go to Next Block</td> <td>Ctrl+]</td> </tr>
     <tr> <td>Comment/Uncomment line or selected text</td> <td>Ctrl+/</td> </tr>
-    <tr> <td>View Cursor Information</td> <td>F1</td> </tr>
+    <tr> <td>View Expression Information</td> <td>F1</td> </tr>
     <tr> <td>Jump to Declaration</td> <td>F2</td> </tr>
 
     <tr> 
