@@ -18,7 +18,7 @@ LiteIDE Roadmap
 * <strike>Jump to declaration</strike>
 * New semantic analysis
 * Expression information realtime tooltip
-* Jump to declaration to fast
+* Make jump to declaration fast
 
 ### Documents
-* Change all document to markdown
+* Change all documents to markdown
