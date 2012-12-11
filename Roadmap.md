@@ -9,7 +9,7 @@ LiteIDE Roadmap
 * Markdown support
 * Source code lint ([google code issue #75](http://code.google.com/p/golangide/issues/detail?id=75))
 * Mark all occurrences ([issue #7](https://github.com/visualfc/liteide/issues/7))
-* Ctrl press and left button press to jump ([issues #9](https://github.com/visualfc/liteide/issues/9)))
+* Ctrl press and left button press to jump ([issues #9](https://github.com/visualfc/liteide/issues/9))
 
 ### Code completer helper
 * Show function arguments ([issue #6](https://github.com/visualfc/liteide/issues/6))
