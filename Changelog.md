@@ -1,6 +1,56 @@
 LiteIDE update changes log
 
 ### Update logs
+### 2013.1.16 Ver x16
+* support keybord mapping scheme
+* fix: lookup go command in $PATH
+* fix: remove GOBIN enviroment set
+* fix: empty editor cursor position	
+* fix: double click error output to jump source and editor set focus
+  
+### 2013.1.10 Ver x15.2
+* LiteIDE:
+	* use new logo and icon
+	* support go version hg-tip
+* LiteApp:
+	* update logo
+	* update splash	
+	* add action close same/other folder files
+	* fix full screen restore
+* LiteEnv:
+	* add user env files	
+* LiteEditor:
+	* fix `Insert` key
+	* update sublime color scheme
+* GolangDoc:
+	* support go tip version
+	* show error output	
+* GolangCode:
+	* fix code completer icon visible
+* Golang Fmt:
+	* fix timeout option invalid
+* Markdown:
+	* fix critical messsage
+	* add css Documents.css	
+	
+### 2012.12.28 Ver x15.1
+* LiteIDE:
+	* update logo
+* LiteApp:
+	* plugins custom load
+	* custom style use css(Qt Style Sheets)
+	* add style coffee
+	* fix template `doc.go`
+	* tabs middle button close editor
+	* fix memory leak
+* LiteEditor:
+	* font zoom support
+	* add sublime color scheme, thanks for `Henson Lu`
+	* custom tab width and tab to spaces for mimetype
+* LiteEnv:
+	* add cross-compiler   
+* GolangDoc:
+	* fix goto source
 
 ### 2012.12.18 Ver x15
 * LiteIDE:
