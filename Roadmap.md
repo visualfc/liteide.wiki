@@ -11,6 +11,7 @@ LiteIDE Roadmap
 * Mark all occurrences ([issue #7](https://github.com/visualfc/liteide/issues/7))
 * Ctrl press and left button press to jump ([issue #9](https://github.com/visualfc/liteide/issues/9))
 * Code snippets ([issue #16](https://github.com/visualfc/liteide/issues/16))
+* Vim mode
 
 ### Code completer helper
 * Show function arguments ([issue #6](https://github.com/visualfc/liteide/issues/6))
