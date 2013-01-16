@@ -22,5 +22,8 @@ LiteIDE Roadmap
 * Expression information realtime tooltip
 * Make jump to declaration fast
 
+### Debug
+* support test
+
 ### Documents
 * Change all documents to markdown
