@@ -1,6 +1,70 @@
 LiteIDE update changes log
 
 ### Update logs
+### 2013.5.8 Ver x18
+* English spelling and grammar corrections throughout, thanks for Nik-U <https://github.com/Nik-U>
+* LiteIDE:
+	* Improved event log
+* litefind:
+	* Find/Replace commands highlight existing text
+	* enable find file
+	* add close button	
+* liteeditor:
+	* Word wrap support
+	* Added option to trim whitespace on save
+	* Added option to hide edit toolbar
+	* update kate and color scheme
+	* fix kate/highlight tab
+	* fix editor indent guide by tabsize
+* liteapp:
+	* fix full screen bug
+* litebuild:
+	* execute use combbox	
+	* add close button
+* litedebug:
+	* add close button
+* markdown:
+	* enable markdown(sundown) extend
+
+### 2013.2.8 Ver x17
+* LiteIDE:
+	* move execute from filesystem to bottom tool
+	* escape for any bottom tool window (find , execute ...)
+	* macosx lion full screen
+	* add color theme highcontrastdark.xml and app theme black.qss, thanks for addxtoy <pollux@lavabit.com>
+	* add tr liteide_de.ts , thanks for Helge Plaschke <https://github.com/HelgePlaschke>
+	* fix keybord scheme 
+* liteeditor:
+	* show tab ident guide
+	* show find scope expression
+	* show selection scope expression
+	* show file eof - option
+	* show line wrap (markdown editor)
+	* update current line color
+	* any time focus if need
+	* fix zoom tab width
+	* fix open file cursor position start
+	* fix set color theme not request restart
+* markdown:
+	* fix export path
+* filesystem:
+	* fix double clicked item and execute
+* litedebug:
+	* save/restore start editor
+	* fix breakpoint move in editor
+	* fix debug target args
+* litefind:
+	* new find and replace
+	* fix find editor and unfold
+	* fix backword find	
+* litebuild:		
+	* add test bench	
+* document:
+	* enable zoom font size Ctrl++/Ctrl+-/Ctrl+0
+	* fix find crash
+* gopath setup:
+	* fix invalid path
+
 ### 2013.1.16 Ver x16
 * support keybord mapping scheme
 * fix: lookup go command in $PATH
