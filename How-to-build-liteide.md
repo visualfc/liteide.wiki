@@ -22,3 +22,9 @@
     set MINGWDIR=C:\Qt\qtcreator-2.4.1\mingw
     build_mingw.cmd
     deploy_qt4_webkit.cmd    
+
+### Linux
+    cd liteide/build
+    set QTDIR=$HOME/QtSDK/474/gcc
+    ./build_linux.sh
+    ./deploy_linux_qt4.sh
