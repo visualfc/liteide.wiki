@@ -3,7 +3,7 @@
 ## Qt Version
 * 4.7.4
 * 4.8.4
-* 5.0.1
+* 5.0.1 or high
 
 ## Install QtSDK
 <http://qt-project.org/>
