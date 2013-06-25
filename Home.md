@@ -5,6 +5,9 @@ This is the main wiki for [LiteIDE](http://github.com/visualfc/liteide/). Please
 ## Usage
 * [[Keyboard shortcuts]]
 
+## Build
+* [[Build]]
+
 ## FAQ
 * [[FAQ]]
 
