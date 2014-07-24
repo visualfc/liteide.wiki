@@ -5,15 +5,14 @@ This is the main wiki for [LiteIDE](http://github.com/visualfc/liteide/). Please
 ## Usage
 * [[Keyboard shortcuts]]
 
-## Build
-* [[Build]]
+## Install
+* [Install](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/install.md)
 
 ## FAQ
-* [[FAQ]]
+* [FAQ](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/guide.md)
 
 ## Roadmap
 * [[Roadmap]]
 
-***
 ## Change Log
 * [Change Log](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/changes.md)
