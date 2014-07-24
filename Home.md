@@ -15,4 +15,5 @@ This is the main wiki for [LiteIDE](http://github.com/visualfc/liteide/). Please
 * [[Roadmap]]
 
 ***
-## [Change Log](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/changes.md)
+## Change Log
+* [Change Log](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/changes.md)
