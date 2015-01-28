@@ -2,7 +2,7 @@ LiteIDE Roadmap
 
 ### Frontend
 * <strike>Change LiteApp to dynamic lib</strike>
-* <strike>c++ fronted</strike>
+* <strike>c++ frontend</strike>
 * go frontend
 
 ### Editor
