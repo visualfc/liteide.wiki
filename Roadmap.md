@@ -1,30 +1,30 @@
 LiteIDE Roadmap
 
 ### Frontend
-* <strike>Change LiteApp to dynamic lib</strike>
-* <strike>c++ frontend</strike>
+* Change LiteApp to dynamic lib (done)
+* c++ frontend (done)
 * go frontend
 
 ### Editor
-* <strike>Markdown support</strike>
-* Source code lint ([google code issue #75](http://code.google.com/p/golangide/issues/detail?id=75))
-* <strike>Mark all occurrences ([issue #7](https://github.com/visualfc/liteide/issues/7))</strike>
-* Ctrl press and left button press to jump ([issue #9](https://github.com/visualfc/liteide/issues/9))
-* Code snippets ([issue #16](https://github.com/visualfc/liteide/issues/16))
+* Markdown support (done)
+* Source code lint ([google code issue #75](http://code.google.com/p/golangide/issues/detail?id=75)) 
+* Mark all occurrences ([issue #7](https://github.com/visualfc/liteide/issues/7)) (done)
+* Ctrl press and left button press to jump ([issue #9](https://github.com/visualfc/liteide/issues/9)) (done)
+* Code snippets ([issue #16](https://github.com/visualfc/liteide/issues/16)) (done)
 * Vim mode
 
 ### Code completer helper
-* Show function arguments ([issue #6](https://github.com/visualfc/liteide/issues/6))
+* Show function arguments ([issue #6](https://github.com/visualfc/liteide/issues/6)) (done)
 
 ### Go syntax parser
-* <strike>Expression information view</strike>
-* <strike>Jump to declaration</strike>
+* Expression information view (done)
+* Jump to declaration (done)
 * New semantic analysis
 * Expression information realtime tooltip
 * Make jump to declaration fast
 
 ### Debug
-* support test
+* support test (done)
 
 ### Documents
-* Change all documents to markdown
+* Change all documents to markdown (done)
