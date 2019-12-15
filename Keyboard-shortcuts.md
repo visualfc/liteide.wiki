@@ -46,7 +46,7 @@ LiteIDE keyboard shortcuts
 <tr><td>Continue</td><td>F5</td></tr>
 <tr><td>Insert/Remove BreakPoint</td><td>F9</td></tr>
 <tr><td>Stop Debug</td><td>Shift+F5</td></tr>
-<tr><td>Step Info</td><td>F11</td></tr>
+<tr><td>Step Into</td><td>F11</td></tr>
 <tr><td>Step Over</td><td>F10</td></tr>
 <tr><td>Step Out</td><td>Shift+F11</td></tr>
 <tr><td>Run to Line</td><td>Shift+F10</td></tr>
