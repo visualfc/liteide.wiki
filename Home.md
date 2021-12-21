@@ -6,7 +6,7 @@ This is the main wiki for [LiteIDE](http://github.com/visualfc/liteide/). Please
 * [[Keyboard shortcuts]]
 
 ## Install
-* [Install](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/install.md)
+* [Install](https://linkify.me/pSfAw9e)
 
 ## FAQ
 * [FAQ](https://github.com/visualfc/liteide/blob/master/liteidex/deploy/welcome/en/guide.md)
