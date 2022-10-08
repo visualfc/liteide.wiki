@@ -6,8 +6,7 @@ Use LiteIDE development golang need to install the Go language development envir
 Begin by installing the Go language runtime.  Detailed instructions can be found at <http://golang.org/doc/install.html>.  Testing your installation before continuing is highly recommended.
 
 ## Install from binary
-<http://code.google.com/p/golangide>
-
+[Download](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip)
 ### Windows
 Download the archive and extract it into c:\
 
